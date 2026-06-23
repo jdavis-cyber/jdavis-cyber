@@ -4,7 +4,7 @@
 
 I sit at the intersection of **DoD/federal program execution**, **security · compliance · audit**, and **hands-on GenAI engineering** — turning frameworks into enforced, testable controls and the evidence an assessor will actually accept.
 
-- 🏛️ **Governance & compliance:** ISO/IEC 42001 (AIMS) · ISO/IEC 27001 · NIST AI RMF · CMMC · AIGP
+- 🏛️ **Governance & compliance:** ISO/IEC 42001 (AIMS) · ISO/IEC 27001 · ISO/IEC 27701 · NIST AI RMF · CMMC · AIGP
 - 🛠️ **Governance-as-code:** policy controls, phase gates, append-only/hash-chained audit, auditor-ready evidence packages — wired into the runtime, not bolted on
 - 🤖 **Hands-on GenAI:** agentic systems, multi-provider LLM orchestration, secure-by-design AI
 - 🎯 **Federal/DoD program execution:** CPMAI lifecycle, ATO/RMF discipline, regulated delivery
