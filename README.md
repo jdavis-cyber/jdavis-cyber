@@ -23,12 +23,12 @@ I work at the intersection of DoW/federal program execution, security · complia
 
 ---
 
-### Portfolio — private, discussion welcome
+### Portfolio
 
-- **Lliam-GOV** — a personal AI agent with a governance-as-code overlay: encryption, approval gates, hash-chained audit, a control matrix crosswalked to CMMC / 800-171 / ISO 42001 / 27001.
-- **Priora** — an AI lifecycle governance platform operationalizing the Decisions playbook.
+- **[Lliam-GOV](https://github.com/jdavis-cyber/lliam-gov)** — a public, open security-as-code case study testing how far policy, runtime controls, and automated evidence can constrain a frontier-model-capable knowledge-work agent without eliminating useful capability. The repository publishes its self-assessed control baseline, phase evidence, limitations, and capability-preservation results.
+- **Priora** *(private)* — an AI lifecycle governance platform operationalizing the Decisions playbook.
 
-*These repositories are private. I'm happy to discuss the concepts and the governance goals they're intended to implement.*
+Lliam-GOV is public and available for inspection. It is an independent research project—not a certification, authorization, or government endorsement.
 
 ---
 
