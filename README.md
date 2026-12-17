@@ -1,37 +1,24 @@
-# Jerome Davis | Applied AI Strategy and Deployment
+# Jerome Davis | Security Compliance and Assurance
 
-**I take business goals, find where AI can actually move them, and build working systems that are secure, authorized and audit-ready.**
+**Technical GRC, with a focus on AI agent security**
 
-I bring 25+ years of delivery on DoW and federal programs: Army Patriot systems, Navy cybersecurity across 18+ authorized systems, and program management at portfolio scale. I pair that with hands-on GenAI engineering, so what I build ships with its security controls and the evidence an assessor will accept.
+I've engineered security controls for Navy cloud systems and taken about 40 authorization packages through the NIST Risk Management Framework, including work as a Navy Qualified Validator. On one 24-month portfolio of 22 packages, 82% were approved on the first pass.
 
-- **Hands-on GenAI:** agentic systems, multi-provider LLM orchestration, secure-by-design AI
-- **Regulated and public-sector delivery:** CPMAI lifecycle from business case to production, with ATO and RMF authorization built into the plan
-- **Governance as code:** fail-closed authority stores, phase gates, detective controls and auditor-ready evidence chains, wired into the runtime
-- **Governance and compliance:** ISO/IEC 42001, 27001 and 27701 Lead Auditor · NIST AI RMF · CMMC · CPMAI · pursuing AIGP
+In 2026 I built an ISO/IEC 42001 AI management system from scratch and took it through its Stage 2 audit. It came out with no nonconformities and a recommendation for certification. The certificate itself is still pending.
 
----
-
-### Flagship: DoW AI PM Builder
-
-**[dow-ai-pm-builder-template](https://github.com/jdavis-cyber/dow-ai-pm-builder-template)**: a governed, provider-neutral AI software factory with 15 accountable agents, a Security & Compliance Officer in every phase gate, fail-closed authority state, and post-dispatch detective controls. The repository audits itself. A [control matrix](https://github.com/jdavis-cyber/dow-ai-pm-builder-template/blob/main/docs/governance-frameworks/factory-control-matrix.md) maps every mechanism to ISO/IEC 42001 and NIST AI RMF with per-row verification commands, a [Statement of Applicability](https://github.com/jdavis-cyber/dow-ai-pm-builder-template/blob/main/docs/governance-frameworks/factory-soa.md) dispositions every Annex A control, and CI re-verifies the control set on every push. Clone it and run the validation gauntlet; the evidence chain is walkable without me in the room.
+I hold ISO/IEC 42001, 27001 and 27701 Lead Auditor certifications, along with CompTIA SecurityX. The full list is on [my credentials page](https://secondorderstrategy.com/credentials).
 
 ---
 
-### Writing
+### Start here: Agent Access Standard
 
-**[The Decisions That Come Before Scale](https://github.com/jdavis-cyber/decisions-before-scale)**: a free AI lifecycle playbook for regulated environments. It harmonizes CPMAI, ISO/IEC 42001, NIST AI RMF, NIST SP 800-53, and DoW frameworks into one operating model: governance phase gates, a full RACI, risk-and-control mappings, and continuous-compliance monitoring, so accountability is in place *before* AI scales past the point it can be managed cleanly. Free to download, no sign-up.
+**[Agent-Access-Standard](https://github.com/jdavis-cyber/Agent-Access-Standard)** has ten requirements for giving each AI agent its own identity and a named owner, so a reviewer can tell what the agent did from what the person did. It comes with a [10-minute self-check](https://github.com/jdavis-cyber/Agent-Access-Standard/blob/main/self-check.md), an [Excel register](https://github.com/jdavis-cyber/Agent-Access-Standard/blob/main/register/agent-access-register-v2.xlsx) and a [crosswalk](https://github.com/jdavis-cyber/Agent-Access-Standard/blob/main/standard/annex-d-crosswalk.md) to the frameworks auditors already use.
 
-**[Agent Access Standard, version 2](https://secondorderstrategy.com/thinking/agent-access-standard-v2)**: ten requirements and three access patterns for giving AI agents their own identity, with crosswalks to the frameworks auditors already use.
+### Also here
 
----
-
-### Portfolio
-
-- **[Lliam-GOV](https://github.com/jdavis-cyber/lliam-gov)**: a public, open security-as-code case study testing how far policy, runtime controls, and automated evidence can constrain a frontier-model-capable knowledge-work agent without eliminating useful capability. The repository publishes its self-assessed control baseline, phase evidence, limitations, and capability-preservation results.
-- **Priora** *(private)*: an AI lifecycle governance platform operationalizing the Decisions playbook.
-
-Lliam-GOV is public and available for inspection. It is an independent research project, not a certification, authorization, or government endorsement.
+- **[Lliam-GOV](https://github.com/jdavis-cyber/lliam-gov)** is my security and governance overlay on the open-source [Hermes Agent](https://github.com/NousResearch/hermes-agent). You can read the [code that decides which tool calls run](https://github.com/jdavis-cyber/lliam-gov/blob/main/tools/tool_policy.py) and its [tests](https://github.com/jdavis-cyber/lliam-gov/blob/main/tests/tools/test_tool_policy_pdp.py). It is a research project and carries no certification or authorization.
+- **[The Decisions That Come Before Scale](https://github.com/jdavis-cyber/decisions-before-scale)** is a free playbook for deciding who can approve an AI system and what evidence they need first.
 
 ---
 
-Reach me through **[secondorderstrategy.com](https://secondorderstrategy.com)** · open to **Applied AI Strategy and Deployment** roles.
+Reach me through [secondorderstrategy.com](https://secondorderstrategy.com).
